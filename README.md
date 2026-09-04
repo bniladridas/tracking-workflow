@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/basebin/tracking/main/.github/assets/thumbnail.png" alt="tracking" width="100%">
+</p>
+
 # Tracking Workflow
 
 A reusable GitHub Action for tracking project activity in a central issue.
