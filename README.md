@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/basebin/tracking/main/.github/assets/thumbnail.png" alt="tracking" width="100%">
+  <img src="https://raw.githubusercontent.com/Coccinella-Labs/tracking/main/.github/assets/thumbnail.png" alt="tracking" width="100%">
 </p>
 
 # Tracking Workflow
